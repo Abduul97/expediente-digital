@@ -1,0 +1,131 @@
+.quick-search {
+  position: relative;
+  width: 280px;
+}
+
+.search-input-wrapper {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 6px;
+  padding: 0 0.75rem;
+  transition: background 0.2s;
+}
+
+.search-input-wrapper:focus-within {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.search-icon {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.search-input-wrapper input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  padding: 0.5rem 0.6rem;
+  color: white;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+.search-input-wrapper input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.search-loading {
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+.search-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  z-index: 1000;
+}
+
+.search-empty {
+  padding: 1rem;
+  text-align: center;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.search-result {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  transition: background 0.15s;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.search-result:hover {
+  background: #f8f9fa;
+}
+
+.search-result:last-of-type {
+  border-bottom: none;
+}
+
+.result-main {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-width: 0;
+  flex: 1;
+  margin-right: 0.75rem;
+}
+
+.result-numero {
+  font-family: monospace;
+  font-size: 0.75rem;
+  color: #888;
+}
+
+.result-asunto {
+  font-size: 0.9rem;
+  color: #333;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.search-ver-todos {
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  background: #f8f9fa;
+  border: none;
+  border-top: 1px solid #eee;
+  color: #1e3a5f;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.search-ver-todos:hover {
+  background: #f0f0f0;
+}
+
+@media (max-width: 768px) {
+  .quick-search {
+    width: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .quick-search {
+    display: none;
+  }
+}

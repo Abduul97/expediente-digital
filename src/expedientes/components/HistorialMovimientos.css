@@ -1,0 +1,169 @@
+.historial-movimientos {
+  margin-top: 0.5rem;
+}
+
+.historial-timeline {
+  display: flex;
+  flex-direction: column;
+}
+
+.historial-item {
+  display: flex;
+  gap: 1rem;
+  position: relative;
+}
+
+.historial-item.ultimo .historial-contenido {
+  background: #f8fdf8;
+  border-color: #c8e6c9;
+}
+
+.historial-linea {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 36px;
+  flex-shrink: 0;
+}
+
+.historial-icono {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  color: white;
+  flex-shrink: 0;
+  z-index: 1;
+}
+
+.historial-conector {
+  width: 2px;
+  flex: 1;
+  background: #e0e0e0;
+  min-height: 20px;
+}
+
+.historial-contenido {
+  flex: 1;
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.historial-cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.historial-tipo {
+  font-weight: 600;
+  color: #1e3a5f;
+  font-size: 0.95rem;
+}
+
+.historial-tiempo {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.historial-transicion {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.75rem;
+}
+
+.estado-badge {
+  padding: 0.2rem 0.6rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.historial-transicion .flecha {
+  color: #999;
+  font-size: 0.9rem;
+}
+
+.duracion-estado {
+  font-size: 0.75rem;
+  color: #888;
+  font-style: italic;
+  margin-left: 0.5rem;
+}
+
+.historial-observacion {
+  margin: 0.5rem 0;
+  padding: 0.6rem 0.8rem;
+  background: #f9f9f9;
+  border-left: 3px solid #ddd;
+  border-radius: 0 4px 4px 0;
+  font-size: 0.9rem;
+  color: #555;
+  font-style: italic;
+}
+
+.historial-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-size: 0.8rem;
+  color: #666;
+  margin-top: 0.5rem;
+}
+
+.meta-usuario .rol {
+  color: #999;
+  margin-left: 0.25rem;
+}
+
+.meta-area {
+  background: #e3f2fd;
+  color: #1565c0;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+}
+
+.meta-docs {
+  color: #7b1fa2;
+}
+
+.historial-fecha-exacta {
+  font-size: 0.75rem;
+  color: #aaa;
+  margin-top: 0.5rem;
+  text-align: right;
+}
+
+@media (max-width: 600px) {
+  .historial-linea {
+    width: 28px;
+  }
+  
+  .historial-icono {
+    width: 28px;
+    height: 28px;
+    font-size: 0.85rem;
+  }
+
+  .historial-contenido {
+    padding: 0.75rem;
+  }
+
+  .historial-transicion {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .duracion-estado {
+    margin-left: 0;
+  }
+}

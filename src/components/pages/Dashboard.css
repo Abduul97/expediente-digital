@@ -1,0 +1,88 @@
+.dashboard h2 {
+  margin: 0 0 0.5rem;
+  color: #1e3a5f;
+}
+
+.dashboard-intro {
+  margin: 0 0 2rem;
+  color: #666;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.dashboard-card {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-card.destacado {
+  background: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 100%);
+  color: white;
+}
+
+.dashboard-card.destacado .card-header h3 {
+  color: white;
+}
+
+.dashboard-card.destacado p {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.dashboard-card.destacado .card-action {
+  background: white;
+  color: #1e3a5f;
+}
+
+.dashboard-card.destacado .card-action:hover {
+  background: #f0f0f0;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
+.card-header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #1e3a5f;
+}
+
+.card-badge {
+  background: #e53935;
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.25rem 0.6rem;
+  border-radius: 12px;
+}
+
+.dashboard-card p {
+  margin: 0 0 1.25rem;
+  color: #666;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.card-action {
+  background: #1e3a5f;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.25rem;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.card-action:hover {
+  background: #2d5a87;
+}

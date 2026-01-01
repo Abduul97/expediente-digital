@@ -1,0 +1,105 @@
+.expedientes-list {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.list-header h2 {
+  margin: 0;
+  color: #1e3a5f;
+}
+
+.btn-nuevo {
+  background: #1e3a5f;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.25rem;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-nuevo:hover {
+  background: #2d5a87;
+}
+
+.loading-state,
+.error-state,
+.empty-state {
+  text-align: center;
+  padding: 3rem;
+  color: #666;
+}
+
+.error-state {
+  color: #c00;
+}
+
+.empty-state .btn-nuevo {
+  margin-top: 1rem;
+}
+
+.expedientes-table-container {
+  overflow-x: auto;
+}
+
+.expedientes-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.expedientes-table th,
+.expedientes-table td {
+  padding: 0.875rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.expedientes-table th {
+  background: #f8f9fa;
+  font-weight: 600;
+  color: #333;
+  white-space: nowrap;
+}
+
+.expedientes-table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+.col-numero {
+  font-family: monospace;
+  font-weight: 500;
+}
+
+.col-asunto {
+  max-width: 250px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.btn-ver {
+  background: transparent;
+  color: #1e3a5f;
+  border: 1px solid #1e3a5f;
+  padding: 0.4rem 0.875rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-ver:hover {
+  background: #1e3a5f;
+  color: white;
+}
